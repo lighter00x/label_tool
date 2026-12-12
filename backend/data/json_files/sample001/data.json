@@ -1,0 +1,60 @@
+{
+  "基本信息": {
+    "论文题目": "Discovery of JNJ-63576253: A Clinical Stage Androgen Receptor Antagonist for F877L Mutant and Wild-Type Castration-Resistant Prostate Cancer (mCRPC)",
+    "论文作者": "Zhuming Zhang, Peter J. Connolly, Heng Keang Lim, Vineet Pande, Lieven Meerpoel, Christopher Teleha, Jonathan R. Branch, Janine Ondrus, Ian Hickson, Tammy Bush, Leopoldo Luistro, Kathryn Packman, James R. Bischoff, Salam Ibrahim, Christopher Parrett, Yolanda Chong, Marco M. Gottardis, and Gilles Bignan",
+    "论文研究内容以及主要贡献": "本研究旨在发现针对F877L突变型和野生型去势抵抗性前列腺癌（mCRPC）的雄激素受体（AR）拮抗剂。研究人员发现化合物4（JNJ-pan-AR）具有广谱AR拮抗活性，但存在潜在的生物活化毒性。通过对化合物4进行先导化合物优化，特别是对“B”环进行苯基到吡啶基的生物等排替换，并对哌啶环进行N-去甲基化，成功消除了生物活化途径，并显著改善了体内安全性。最终，化合物5（JNJ-63576253）被确认为临床阶段的下一代AR拮抗剂，具有优异的药效和安全性，为mCRPC患者提供了新的治疗选择。"
+  },
+  "起始分子信息": {
+    "SMILES": "C(F)(F)(F)c1cc(N2C(=O)C3(CCC3)N(c3ccc(OC4CCN(C)CC4)cc3)C2=S)cnc1C#N",
+    "存在问题": "存在潜在的生物活化途径，导致不可接受的肝毒性。"
+  },
+  "steps": {
+    "1": {
+      "start": "C(F)(F)(F)c1cc(N2C(=O)C3(CCC3)N(c3ccc(OC4CCN(C)CC4)cc3)C2=S)cnc1C#N",
+      "change": "对“B”环进行苯基到吡啶基的生物等排替换，并对哌啶环进行N-去甲基化。",
+      "end": "C(F)(F)(F)c1cc(N2C(=O)C3(CCC3)N(c3cnc(OC4CCNCC4)nc3)C2=S)cnc1C#N"
+    }
+  },
+  "分子数据指标": {
+    "药效指标": {
+      "IC50": "LNCaP F877L IC50 = 37 ± 47 nM; LNCaP WT IC50 = 54 ± 53 nM",
+      "EC50": "null"
+    },
+    "理化性质": {
+      "logP": "null",
+      "logS": "null",
+      "logD7.4": "null"
+    },
+    "吸收": {
+      "Caco-2 Permeability": "null",
+      "human oral bioavailability": "45%",
+      "MDCK Permeability": "5.62 × 10^-6 cm/s",
+      "Pgp inhibitor": "null",
+      "Pgp substrate": "null"
+    },
+    "分布": {
+      "Blood-Brain Barrier": "null",
+      "PAMPA": "null",
+      "Plasma Protein Binding": "null",
+      "VDss": "6.11 L/kg"
+    },
+    "代谢": {
+      "cyp1a2": "null",
+      "cyp2c9": "null",
+      "cyp2c19": "null",
+      "cyp2d6": "null",
+      "cyp3a4": "null"
+    },
+    "排泄": {
+      "Clearance": "15.0 mL/min/kg",
+      "t1/2 half-life": "5.99 h"
+    },
+    "毒性": {
+      "Ames mutagenicity": "null",
+      "DILI (Drug-Induced Liver Injury)": "无肝毒性",
+      "Genotoxicity": "null",
+      "hERG Blocker": "null",
+      "ROA (Rat Oral Acute Toxicity)": "null"
+    }
+  }
+}
