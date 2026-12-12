@@ -50,10 +50,10 @@ python run.py
 
 API 文档：http://localhost:8000/docs
 
-默认账户：
+默认账户（密码在 `backend/.env` 中通过 `INIT_ADMIN_PASSWORD`、`INIT_ANNOTATOR_PASSWORD` 配置）：
 
-- 管理员：`admin / admin123`
-- 标注员：`annotator1` ~ `annotator3 / password123`
+- 管理员：`admin`
+- 标注员：`annotator1` ~ `annotator3`
 
 ## 前端启动
 

@@ -94,8 +94,8 @@ if __name__ == "__main__":
 
         print("\n✓ 数据库初始化完成！")
         print("\n默认账户:")
-        print("  管理员: admin / admin123")
-        print("  标注员: annotator1-3 / password123")
+        print(f"  管理员: {settings.INIT_ADMIN_USERNAME}（密码见 .env 的 INIT_ADMIN_PASSWORD）")
+        print("  标注员: annotator1-3（密码见 .env 的 INIT_ANNOTATOR_PASSWORD）")
     except Exception as e:
         print(f"\n✗ 初始化失败: {e}")
         exit(1)

@@ -12,10 +12,15 @@ class Settings(BaseSettings):
     # 数据库
     DATABASE_URL: str = "sqlite:///./data/database.db"
 
-    # JWT认证
-    SECRET_KEY: str = "your-secret-key-change-in-production-12345678901234567890"
+    # JWT认证（SECRET_KEY 从 .env 读取，生产环境务必修改）
+    SECRET_KEY: str = "change-me-in-production"
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
+
+    # 初始化演示账号（敏感值放 .env）
+    INIT_ADMIN_USERNAME: str = "admin"
+    INIT_ADMIN_PASSWORD: str = "change-me"
+    INIT_ANNOTATOR_PASSWORD: str = "change-me"
 
     # 应用
     APP_NAME: str = "标注平台系统"

@@ -1,5 +1,6 @@
 """初始化服务 - 创建演示数据和加载文件数据"""
 from sqlalchemy.orm import Session
+from app.config import settings
 from app.models.user import User, UserRole
 from app.models.annotation import AnnotationStatistics
 from app.utils.security import hash_password
@@ -10,13 +11,13 @@ def init_demo_data(db: Session):
     """初始化演示数据"""
 
     # 检查是否已初始化
-    if db.query(User).filter(User.username == "admin").first():
+    if db.query(User).filter(User.username == settings.INIT_ADMIN_USERNAME).first():
         return  # 已初始化，直接返回
 
     # 创建管理员账户
     admin = User(
-        username="admin",
-        password_hash=hash_password("admin123"),
+        username=settings.INIT_ADMIN_USERNAME,
+        password_hash=hash_password(settings.INIT_ADMIN_PASSWORD),
         real_name="系统管理员",
         role=UserRole.ADMIN,
         is_active=True
@@ -26,9 +27,9 @@ def init_demo_data(db: Session):
 
     # 创建标注员账户
     annotators_data = [
-        {"username": "annotator1", "password": "password123", "real_name": "标注员1"},
-        {"username": "annotator2", "password": "password123", "real_name": "标注员2"},
-        {"username": "annotator3", "password": "password123", "real_name": "标注员3"},
+        {"username": "annotator1", "password": settings.INIT_ANNOTATOR_PASSWORD, "real_name": "标注员1"},
+        {"username": "annotator2", "password": settings.INIT_ANNOTATOR_PASSWORD, "real_name": "标注员2"},
+        {"username": "annotator3", "password": settings.INIT_ANNOTATOR_PASSWORD, "real_name": "标注员3"},
     ]
 
     annotator_ids = []
